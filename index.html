@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jah bless - Three.js CDN (vanilla)</title>
+    <link rel="stylesheet" href="./canvas-style.css" />
+  </head>
+  <body>
+<div id="app">
+      <canvas id="c-webgl" aria-label="Canvas Kumek WebGL" style="position:fixed; inset:0; width:100%; height:100%; display:block;"></canvas>
+      <canvas id="c2d" aria-label="Canvas Kumek 2D" style="position:fixed; inset:0; width:100%; height:100%; display:block; pointer-events:auto;"></canvas>
+    </div>
+
+    <div class="ui" aria-hidden="true">
+      <div class="title" id="uiTitle">KUMEK</div>
+      <div class="sub" id="uiSub">nimiedades</div>
+      <div class="levelName" id="uiLevel">I. La Nimiedad / algo apenas existe</div>
+    </div>
+
+    <div class="bars" aria-hidden="true">
+      <div class="bar" id="bar0"></div>
+      <div class="bar" id="bar1"></div>
+      <div class="bar" id="bar2"></div>
+    </div>
+
+    <div class="hint" id="uiHint">click para avanzar</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+  }
+}
+</script>
+
+<script type="module" src="./app-mix-three-2d.js" defer></script>
+
+
+
+
+  </body>
+</html>
+
